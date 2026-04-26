@@ -1,1 +1,11 @@
-C:\Users\ELibrary\Desktop\New folder\gallery.html
+C:\Users\ELibrary\Desktop\New folder\gallery.htm
+
+ol>
+        <li><a href="index.html">home</a></li>
+        <li><a href="anout.html">about</a></li>
+        <li><a href="contack.html">contack</a></li>
+        <li><a href="gallery.html">gallery</a></li>
+    
+    
+    </ol>
+
